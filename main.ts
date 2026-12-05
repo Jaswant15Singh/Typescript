@@ -7,3 +7,7 @@ isWorking=false;
 console.log(username, age, isWorking);
 
 
+let city='Kildare';
+// city=12  gives error as city can be only string
+let newCity : string | number='Kildare'
+newCity = 12;
