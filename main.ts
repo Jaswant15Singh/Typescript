@@ -18,3 +18,12 @@ console.log(middleName);
 middleName=null;
 console.log(middleName);
 
+
+let isAny: any= 'name';
+isAny=12;
+console.log(isAny);
+isAny=false;
+console.log(isAny);
+// can be changed to any data type
+
+
