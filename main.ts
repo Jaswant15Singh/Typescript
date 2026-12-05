@@ -27,3 +27,17 @@ console.log(isAny);
 // can be changed to any data type
 
 
+let input: unknown ="jaswant";
+//  input.toLowerCase() doesn't works here, will have to check the type first
+
+if(typeof input === 'string'){
+  input.toLowerCase()
+}
+input=45.23;
+// Math.floor(input)   wont work, needs to check type first
+if (typeof input === "number") {
+  Math.floor(input);
+}
+
+
+
