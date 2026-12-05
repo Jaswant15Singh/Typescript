@@ -11,3 +11,10 @@ let city='Kildare';
 // city=12  gives error as city can be only string
 let newCity : string | number='Kildare'
 newCity = 12;
+
+
+let middleName: null | undefined;
+console.log(middleName);
+middleName=null;
+console.log(middleName);
+
